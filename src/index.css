@@ -1,0 +1,106 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+}
+
+:root {
+  --body-bg: #22252A;
+  --header-bg: #18191B;
+  --white: #fff;
+  --blue-badge: #0460EE;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  background: no-repeat center/contain url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI1LjIuMiwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkNhbHF1ZV8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIKCSB2aWV3Qm94PSIwIDAgNTk0LjIgNDMwLjgiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDU5NC4yIDQzMC44OyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+CjxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+Cgkuc3Qwe2ZpbGw6IzAwNjFFRTt9Cgkuc3Qxe29wYWNpdHk6MC41O30KCS5zdDJ7ZmlsbDp1cmwoI1NWR0lEXzFfKTt9Cgkuc3Qze2ZpbGw6I0ZGM0MwMDt9Cjwvc3R5bGU+CjxnPgoJPGcgaWQ9IkNhbHF1ZV8yXzFfIj4KCQk8ZyBpZD0iQ2FscXVlXzEtMiI+CgkJCTxnPgoJCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTAsMzU5LjRMNzUuNiwyODhjMjAuNiwyNC44LDM5LjksMzkuMyw2Ni42LDM5LjNjMjkuMSwwLDQ3LjgtMjAsNDcuOC01OS4zVjBoMTE2Ljh2MjY4LjcKCQkJCQljMCw1My4yLTEzLjMsOTAuOC00MS44LDExOS4yYy0yNy44LDI3LjgtNjcuOCw0My0xMTYuMiw0M0M3NSw0MzAuOCwzMC4yLDQwMCwwLDM1OS40eiIvPgoJCQk8L2c+CgkJCTxnIGNsYXNzPSJzdDEiPgoKCQkJCQk8bGluZWFyR3JhZGllbnQgaWQ9IlNWR0lEXzFfIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjE1MS4xMzQiIHkxPSIyMDMuODg4NyIgeDI9IjI3MC4wMzQiIHkyPSIyNDYuMTY4NyIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgxIDAgMCAtMSAwIDQzMikiPgoJCQkJCTxzdG9wICBvZmZzZXQ9IjAiIHN0eWxlPSJzdG9wLWNvbG9yOiNGRkZGRkY7c3RvcC1vcGFjaXR5OjAiLz4KCQkJCQk8c3RvcCAgb2Zmc2V0PSIxIiBzdHlsZT0ic3RvcC1jb2xvcjojMDAwMDAwIi8+CgkJCQk8L2xpbmVhckdyYWRpZW50PgoJCQkJPHBhdGggY2xhc3M9InN0MiIgZD0iTTAsMzU5LjRMNzUuNiwyODhjMjAuNiwyNC44LDM5LjksMzkuMyw2Ni42LDM5LjNjMjkuMSwwLDQ3LjgtMjAsNDcuOC01OS4zVjBoMTE2Ljh2MjY4LjcKCQkJCQljMCw1My4yLTEzLjMsOTAuOC00MS44LDExOS4yYy0yNy44LDI3LjgtNjcuOCw0My0xMTYuMiw0M0M3NSw0MzAuOCwzMC4yLDQwMCwwLDM1OS40eiIvPgoJCQk8L2c+CgkJCTxwb2x5Z29uIGNsYXNzPSJzdDMiIHBvaW50cz0iNDc3LjQsMCAzOTIuMSwyNjcuMSAzMDYuOCwwIDE5MCwwIDM0Mi4xLDQyNSA0NDIsNDI1IDU5NC4yLDAgCQkJIi8+CgkJPC9nPgoJPC9nPgo8L2c+Cjwvc3ZnPgo=');
+}
+
+body {
+  background: var(--body-bg);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  margin-bottom: 60px;
+  background: var(--header-bg);
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+a{
+    color: var(--white);
+}
+
+
+.card {
+  width: 275px;
+  height: 400px;
+  border: 1px solid black;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: relative;
+}
+
+.card-header img {
+  width: 100%;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 20px;
+  color: var(--white);
+}
+
+.price {
+  font-size: 1.2rem;
+}
+
+.card-badge {
+  background: var(--blue-badge);
+  padding: 4px 10px;
+  border-radius: 8px;
+  text-transform: uppercase;
+  font-size: 14px;
+  width: 100px;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.products-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+footer {
+  margin-top: 60px;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  color: var(--white);
+}
+
